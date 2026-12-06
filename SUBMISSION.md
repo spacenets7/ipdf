@@ -2,6 +2,10 @@
 
 ## What I Built
 
+**Open-weight models. On my phone. While I go for a walk.**
+
+The models run on hosted infrastructure. My phone is the reading, study and listening interface. No mobile GPU or model download required.
+
 I like the idea of reading research papers. I like the part where I have to look up the same unfamiliar term, make my own study cards, and reconstruct the explanation from three different tabs considerably less.
 
 So I built **iPDF: research at your own pace**.
@@ -27,7 +31,7 @@ The paper stays the main content. A summary is not the main output. Students, de
 - **[Full application](https://ipdf-tvvn.onrender.com/)** — GitHub sign-in, PDF/arXiv preparation, private libraries, tutor and listening.
 - **[Try the sample directly](https://spacenets7.github.io/ipdf/demo.html)** — working glossary terms, study cards and browser narration, clearly labelled as an authored format demonstration.
 
-**Video demo:** _Walkthrough link to be added._
+{% embed https://www.youtube.com/watch?v=RsLvIKrpon0 %}
 
 ![iPDF project site with an interactive format preview](https://spacenets7.github.io/ipdf/assets/pages-preview.png)
 
@@ -100,8 +104,6 @@ I built with assistance from **Codex**, using an iterative loop: implement a ste
 
 The [commit history](https://github.com/spacenets7/ipdf/commits/main/) and [validation log](https://github.com/spacenets7/ipdf/blob/main/VALIDATION.md) document the implementation and checks. A public agent-session transcript is not attached; those links are a build record, not a transcript.
 
-<!-- Optional before publishing: replace this comment with a reviewed, sanitized public session link or a valid agent_session embed. Do not paste private logs, credentials or machine paths. -->
-
 *AI disclosure: Codex assisted with implementation and drafted this write-up. The technical claims above are tied to the repository and recorded checks.*
 
 ## The Lazy Payoff
@@ -118,3 +120,5 @@ I have not run a timed study or measured learning gains. The saved effort is a d
 - **Best Use of Ultramarine** — Paper Instruments’ Ultramarine is used as the optional DEEP backend for source grounding and table selection. Recorded run costs and their limits are reported above.
 - **Best Use of ElevenLabs** — optional section narration is synthesized into cached MP3 audio, with browser speech available as a fallback.
 - **Best Use of GitHub Copilot** — entering through the challenge’s listed **GitHub Actions automation** option: Actions runs the mocked tests and static-reader build on pushes and pull requests. The coding assistant used was Codex; I am not claiming Copilot usage.
+
+Partner tags: [#elevenlabs](https://dev.to/t/elevenlabs) · [#render](https://dev.to/t/render) · [#ultramarine](https://dev.to/t/ultramarine) / [Paper Instruments](https://paperinstruments.com/) · [#githubcopilot](https://dev.to/t/githubcopilot).
